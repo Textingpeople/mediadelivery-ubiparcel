@@ -16,28 +16,28 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.png",
   },
-  title: "LifeEase Concierge | Personal Concierge & Virtual Assistance for Employees",
+  title: "Ubiparcel | Personal Concierge & Virtual Assistance for Employees",
   description: "Professional personal concierge and virtual assistance services for employees. We handle life's tasks — doctor appointments, groceries, travel planning, errands, and more.",
   openGraph: {
-    title: "LifeEase Concierge | Personal Concierge & Virtual Assistance for Employees",
+    title: "Ubiparcel | Personal Concierge & Virtual Assistance for Employees",
     description: "Professional personal concierge and virtual assistance services for employees. We handle life's tasks so you can focus on what matters.",
-    url: "https://lifeeaseconcierge.com",
-    siteName: "LifeEase Concierge",
+    url: "https://ubiparcel.com",
+    siteName: "Ubiparcel",
     images: [
       {
-        url: "https://lifeeaseconcierge.com/ASC%20Verify%20Logo.png",
+        url: "https://ubiparcel.com/favicon.png",
         width: 500,
         height: 167,
-        alt: "LifeEase Concierge",
+        alt: "Ubiparcel",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "LifeEase Concierge | Personal Concierge & Virtual Assistance for Employees",
+    title: "Ubiparcel | Personal Concierge & Virtual Assistance for Employees",
     description: "Professional personal concierge and virtual assistance services for employees.",
-    images: ["https://lifeeaseconcierge.com/ASC%20Verify%20Logo.png"],
+    images: ["https://ubiparcel.com/favicon.png"],
   },
 };
 

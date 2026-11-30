@@ -37,7 +37,7 @@ export default function PrivacyPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-20">
             <Link href="/" className="flex-shrink-0">
-              <Image src="/Ubiparcel Logo.png" alt="Ubiparcel" width={500} height={167} className="h-14 w-auto" priority />
+              <span style={{ fontFamily: "sans-serif", fontWeight: 800, fontSize: "1.5rem", color: "#0f2744", letterSpacing: "-0.02em" }}>Ubiparcel</span>
             </Link>
             <div className="hidden md:flex items-center gap-6">
               {NAV_LINKS.map(l => (
@@ -180,7 +180,7 @@ export default function PrivacyPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-4 gap-8 mb-8">
             <div>
-              <Image src="/Ubiparcel Logo.png" alt="Ubiparcel" width={160} height={54} className="h-10 w-auto mb-3 brightness-0 invert" />
+              <span style={{ fontFamily: "sans-serif", fontWeight: 800, fontSize: "1.2rem", color: "white", letterSpacing: "-0.02em" }}>Ubiparcel</span>
               <p className="text-sm leading-relaxed">Personal concierge and virtual assistance services for employees.</p>
             </div>
             <div>

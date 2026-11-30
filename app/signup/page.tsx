@@ -86,7 +86,7 @@ export default function SignupPage() {
             {/* Logo */}
             <div className="flex justify-center mb-6">
               <Link href="/">
-                <Image src="/Ubiparcel Logo.png" alt="Ubiparcel" width={160} height={54} className="h-12 w-auto" />
+                <span style={{ fontFamily: "sans-serif", fontWeight: 800, fontSize: "1.4rem", color: "#0f2744", letterSpacing: "-0.02em" }}>Ubiparcel</span>
               </Link>
             </div>
 

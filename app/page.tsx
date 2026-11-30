@@ -44,7 +44,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-20">
             <Link href="/" className="flex-shrink-0">
-              <Image src="/LifeEase Concierge Logo.png" alt="LifeEase Concierge" width={500} height={167} className="h-14 w-auto" priority />
+              <span style={{ fontFamily: "sans-serif", fontWeight: 800, fontSize: "1.5rem", color: "#0f2744", letterSpacing: "-0.02em" }}>Ubiparcel</span>
             </Link>
             <div className="hidden md:flex items-center gap-6">
               {NAV_LINKS.map(l => (
@@ -219,7 +219,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-4 gap-8 mb-8">
             <div>
-              <Image src="/LifeEase Concierge Logo.png" alt="LifeEase Concierge" width={160} height={54} className="h-10 w-auto mb-3 brightness-0 invert" />
+              <span style={{ fontFamily: "sans-serif", fontWeight: 800, fontSize: "1.2rem", color: "white", letterSpacing: "-0.02em" }}>Ubiparcel</span>
               <p className="text-sm leading-relaxed">Personal concierge and virtual assistance services for employees.</p>
             </div>
             <div>
@@ -243,13 +243,13 @@ export default function HomePage() {
               <ul className="space-y-2 text-sm">
                 <li><Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
                 <li><Link href="/terms" className="hover:text-white transition-colors">Terms of Service</Link></li>
-                <li className="pt-1">support@lifeeaseconcierge.com</li>
-                <li>(855) 743-8920</li>
+                <li className="pt-1">support@ubiparcel.com</li>
+                <li>(307) 555-0193</li>
               </ul>
             </div>
           </div>
           <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-            <span>&copy; 2025 LifeEase Concierge. All rights reserved.</span>
+            <span>&copy; 2025 Ubiparcel. All rights reserved.</span>
             <div className="flex items-center gap-4">
               <a href="https://g.page/lifeease-concierge" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 hover:opacity-80 transition-opacity" title="Google My Business">
                 <img src="/google-logo.svg" alt="Google My Business" className="w-5 h-5" />

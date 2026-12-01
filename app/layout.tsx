@@ -13,31 +13,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  icons: {
-    icon: "/favicon.png",
-  },
   title: "Ubiparcel | Personal Concierge & Virtual Assistance for Employees",
-  description: "Professional personal concierge and virtual assistance services for employees. We handle life's tasks — doctor appointments, groceries, travel planning, errands, and more.",
+  description: "Ubiparcel is an employee concierge benefit. Send everyday requests — scheduling, errands, home services, travel and event research — and your concierge coordinates them. You approve every step.",
   openGraph: {
     title: "Ubiparcel | Personal Concierge & Virtual Assistance for Employees",
-    description: "Professional personal concierge and virtual assistance services for employees. We handle life's tasks so you can focus on what matters.",
-    url: "https://ubiparcel.com",
+    description: "Ubiparcel is an employee concierge benefit. Send everyday requests — scheduling, errands, home services, travel and event research — and your concierge coordinates them. You approve every step.",
     siteName: "Ubiparcel",
-    images: [
-      {
-        url: "https://ubiparcel.com/favicon.png",
-        width: 500,
-        height: 167,
-        alt: "Ubiparcel",
-      },
-    ],
     type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Ubiparcel | Personal Concierge & Virtual Assistance for Employees",
-    description: "Professional personal concierge and virtual assistance services for employees.",
-    images: ["https://ubiparcel.com/favicon.png"],
   },
 };
 

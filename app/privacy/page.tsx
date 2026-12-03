@@ -7,7 +7,7 @@ const link = { color: colors.accent };
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout title="Privacy Policy" updated="December 1, 2026">
+    <LegalLayout title="Privacy Policy" updated="December 3, 2026">
       <Section title="1. Introduction">
         <p>
           {siteConfig.dba} (&quot;Ubiparcel,&quot; &quot;we,&quot; &quot;our&quot; or &quot;us&quot;) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, share and protect your information when you use our personal concierge and virtual assistance service and website.

@@ -7,7 +7,7 @@ const link = { color: colors.accent };
 
 export default function SmsPolicyPage() {
   return (
-    <LegalLayout title="SMS Policy" updated="December 1, 2026">
+    <LegalLayout title="SMS Policy" updated="December 3, 2026">
       <Section title="1. Program">
         <p>
           Ubiparcel sends two types of text messages to employees who opt in: (1) Account Notifications — request confirmations, appointment reminders and status updates on your concierge requests; and (2) Promotional Marketing — new service announcements and seasonal concierge tips. Each requires separate opt-in.

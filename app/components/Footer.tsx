@@ -81,6 +81,13 @@ export default function Footer() {
 
         <div className="pt-6 text-xs" style={{ borderTop: '1px solid rgba(255,255,255,0.15)', color: faint }}>
           &copy; {year} {siteConfig.dba}. All rights reserved.
+          <p className="mt-1">
+            <span className="whitespace-nowrap">{siteConfig.address}</span>
+            {' · '}
+            <a href={siteConfig.phoneHref} className={`${linkClass} whitespace-nowrap`}>{siteConfig.phoneDisplay}</a>
+            {' · '}
+            <a href={`mailto:${siteConfig.email}`} className={`${linkClass} whitespace-nowrap`}>{siteConfig.email}</a>
+          </p>
         </div>
       </div>
     </footer>

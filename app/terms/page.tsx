@@ -7,7 +7,7 @@ const link = { color: colors.accent };
 
 export default function TermsPage() {
   return (
-    <LegalLayout title="Terms of Service" updated="December 1, 2026">
+    <LegalLayout title="Terms of Service" updated="December 3, 2026">
       <Section title="1. Acceptance of Terms">
         <p>
           By accessing or using the personal concierge and virtual assistance service offered by {siteConfig.dba} (&quot;Ubiparcel,&quot; &quot;we,&quot; &quot;our&quot; or &quot;us&quot;) (the &quot;Service&quot;), you agree to be bound by these Terms of Service (&quot;Terms&quot;). If you do not agree to these Terms, you may not access or use the Service.
